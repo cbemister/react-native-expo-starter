@@ -1,0 +1,193 @@
+/* Global CSS Module Styles */
+
+/* Reset and base styles */
+.container {
+  flex: 1;
+  padding: 16px;
+}
+
+.centerContainer {
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  padding: 16px;
+}
+
+.row {
+  flex-direction: row;
+  align-items: center;
+}
+
+.column {
+  flex-direction: column;
+}
+
+.spaceBetween {
+  justify-content: space-between;
+}
+
+.spaceAround {
+  justify-content: space-around;
+}
+
+.spaceEvenly {
+  justify-content: space-evenly;
+}
+
+.alignCenter {
+  align-items: center;
+}
+
+.alignStart {
+  align-items: flex-start;
+}
+
+.alignEnd {
+  align-items: flex-end;
+}
+
+.justifyCenter {
+  justify-content: center;
+}
+
+.justifyStart {
+  justify-content: flex-start;
+}
+
+.justifyEnd {
+  justify-content: flex-end;
+}
+
+/* Spacing utilities */
+.marginXs {
+  margin: 4px;
+}
+
+.marginSm {
+  margin: 8px;
+}
+
+.marginMd {
+  margin: 16px;
+}
+
+.marginLg {
+  margin: 24px;
+}
+
+.marginXl {
+  margin: 32px;
+}
+
+.paddingXs {
+  padding: 4px;
+}
+
+.paddingSm {
+  padding: 8px;
+}
+
+.paddingMd {
+  padding: 16px;
+}
+
+.paddingLg {
+  padding: 24px;
+}
+
+.paddingXl {
+  padding: 32px;
+}
+
+/* Text utilities */
+.textCenter {
+  text-align: center;
+}
+
+.textLeft {
+  text-align: left;
+}
+
+.textRight {
+  text-align: right;
+}
+
+.textBold {
+  font-weight: bold;
+}
+
+.textMedium {
+  font-weight: 500;
+}
+
+.textRegular {
+  font-weight: normal;
+}
+
+/* Size utilities */
+.fullWidth {
+  width: 100%;
+}
+
+.fullHeight {
+  height: 100%;
+}
+
+.flex1 {
+  flex: 1;
+}
+
+/* Shadow utilities */
+.shadowSm {
+  shadow-color: #000;
+  shadow-offset: {
+    width: 0;
+    height: 1;
+  };
+  shadow-opacity: 0.18;
+  shadow-radius: 1.0;
+  elevation: 1;
+}
+
+.shadowMd {
+  shadow-color: #000;
+  shadow-offset: {
+    width: 0;
+    height: 2;
+  };
+  shadow-opacity: 0.25;
+  shadow-radius: 3.84;
+  elevation: 5;
+}
+
+.shadowLg {
+  shadow-color: #000;
+  shadow-offset: {
+    width: 0;
+    height: 4;
+  };
+  shadow-opacity: 0.30;
+  shadow-radius: 4.65;
+  elevation: 8;
+}
+
+/* Border radius utilities */
+.roundedSm {
+  border-radius: 4px;
+}
+
+.roundedMd {
+  border-radius: 8px;
+}
+
+.roundedLg {
+  border-radius: 12px;
+}
+
+.roundedXl {
+  border-radius: 16px;
+}
+
+.roundedFull {
+  border-radius: 9999px;
+}

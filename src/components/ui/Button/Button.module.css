@@ -1,0 +1,102 @@
+/* Button Component Styles */
+
+.button {
+  padding: 12px 24px;
+  border-radius: 8px;
+  border-width: 0;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+  min-height: 48px;
+}
+
+.buttonText {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Size variants */
+.small {
+  padding: 8px 16px;
+  min-height: 36px;
+}
+
+.small .buttonText {
+  font-size: 14px;
+}
+
+.medium {
+  padding: 12px 24px;
+  min-height: 48px;
+}
+
+.medium .buttonText {
+  font-size: 16px;
+}
+
+.large {
+  padding: 16px 32px;
+  min-height: 56px;
+}
+
+.large .buttonText {
+  font-size: 18px;
+}
+
+/* Variant styles - will be dynamically colored based on theme */
+.primary {
+  /* Colors will be applied via StyleSheet in component */
+}
+
+.secondary {
+  border-width: 1px;
+}
+
+.outline {
+  background-color: transparent;
+  border-width: 1px;
+}
+
+.ghost {
+  background-color: transparent;
+  border-width: 0;
+}
+
+/* State styles */
+.disabled {
+  opacity: 0.5;
+}
+
+.loading {
+  opacity: 0.7;
+}
+
+/* Full width */
+.fullWidth {
+  width: 100%;
+}
+
+/* Icon styles */
+.iconLeft {
+  margin-right: 8px;
+}
+
+.iconRight {
+  margin-left: 8px;
+}
+
+.iconOnly {
+  padding: 12px;
+  min-width: 48px;
+}
+
+.iconOnly.small {
+  padding: 8px;
+  min-width: 36px;
+}
+
+.iconOnly.large {
+  padding: 16px;
+  min-width: 56px;
+}
